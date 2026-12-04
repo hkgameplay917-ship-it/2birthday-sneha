@@ -1,0 +1,486 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Happy Birthday Sneha</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap">
+<style>
+/* Layout: one soft, centered storybook column. Each scene is a chapter that unlocks after the last. */
+:root {
+  --bg: #fff0f4;
+  --surface: #fffafb;
+  --fg: #3a1f2b;
+  --muted: #7d5a68;
+  --accent: #d93a76;
+  --accent-ink: #ffffff;
+  --accent2: #7f5bd0;
+  --soft: #ffd9e6;
+  --line: #f2c3d4;
+  --bear: #c68a58;
+  --bear-in: #e9bd94;
+  --muzzle: #f4dcc2;
+  --bear-ink: #3a1f2b;
+  --font-display: "Fredoka", "Trebuchet MS", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-hand: "Caveat", "Segoe Script", cursive;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1f1220; --surface: #2c1a2e; --fg: #ffe9f1; --muted: #cfa7b8;
+    --accent: #ff7aa9; --accent-ink: #2a0f1d; --accent2: #b9a0ff;
+    --soft: #4a2441; --line: #5c3452; --bear: #d49a66; --bear-in: #efc7a2; --muzzle: #f6e0c8;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1f1220; --surface: #2c1a2e; --fg: #ffe9f1; --muted: #cfa7b8;
+  --accent: #ff7aa9; --accent-ink: #2a0f1d; --accent2: #b9a0ff;
+  --soft: #4a2441; --line: #5c3452; --bear: #d49a66; --bear-in: #efc7a2; --muzzle: #f6e0c8;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font-body);
+  font-size: 17px; line-height: 1.6; margin: 0;
+  padding-block: 1.5rem 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+main { max-width: 620px; margin: 0 auto; display: flex; flex-direction: column; gap: 4.5rem; }
+h1, h2 { font-family: var(--font-display); font-weight: 600; line-height: 1.15; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 9vw, 3.4rem); }
+h2 { font-size: clamp(1.6rem, 6vw, 2.1rem); }
+p { margin: 0; }
+.eyebrow { font-family: var(--font-display); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent2); font-weight: 500; }
+.scene { display: flex; flex-direction: column; gap: 1.25rem; scroll-margin-top: 1rem; }
+.scene > .center { text-align: center; }
+.tease { color: var(--muted); font-style: italic; }
+.hand { font-family: var(--font-hand); font-size: 1.55rem; line-height: 1.3; color: var(--accent); }
+
+button { font: inherit; cursor: pointer; }
+.btn {
+  align-self: center; font-family: var(--font-display); font-weight: 500; font-size: 1.05rem;
+  background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 999px;
+  padding: .8rem 1.7rem; box-shadow: 0 6px 0 color-mix(in srgb, var(--accent) 55%, #000);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(4px); box-shadow: 0 2px 0 color-mix(in srgb, var(--accent) 55%, #000); }
+.btn.ghost { background: var(--surface); color: var(--accent); border: 2px solid var(--accent); box-shadow: none; }
+.btn[disabled] { opacity: .55; cursor: default; transform: none; }
+:focus-visible { outline: 3px solid var(--accent2); outline-offset: 3px; }
+
+/* Bears and speech bubbles */
+.bears { display: flex; justify-content: center; align-items: flex-end; gap: .5rem; }
+.bear-wrap { display: flex; flex-direction: column; align-items: center; gap: .6rem; flex: 1 1 0; min-width: 0; max-width: 240px; }
+.bear { width: 100%; max-width: 150px; height: auto; transform-origin: 50% 90%; animation: sway 3.6s ease-in-out infinite; }
+.bear.b { animation-delay: -1.8s; }
+.bear.hop { animation: hop .6s ease 2; }
+@keyframes sway { 0%,100% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
+@keyframes hop { 0%,100% { transform: translateY(0); } 40% { transform: translateY(-14px) rotate(-4deg); } }
+.bubble {
+  position: relative; background: var(--surface); border: 2px solid var(--line); border-radius: 18px;
+  padding: .7rem .9rem; font-size: .95rem; line-height: 1.4; text-align: center; min-height: 3.4rem;
+  display: flex; align-items: center; justify-content: center; width: 100%;
+}
+.bubble::after {
+  content: ""; position: absolute; bottom: -9px; left: 50%; width: 14px; height: 14px; background: var(--surface);
+  border-right: 2px solid var(--line); border-bottom: 2px solid var(--line); transform: translateX(-50%) rotate(45deg);
+}
+.bubble[hidden] { display: none; }
+.pop { animation: pop .35s ease; }
+@keyframes pop { from { transform: scale(.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+.note {
+  background: var(--surface); border: 2px dashed var(--line); border-radius: 20px; padding: 1rem 1.2rem; text-align: center;
+}
+.warn {
+  align-self: center; display: inline-block; font-family: var(--font-display); font-size: .85rem; letter-spacing: .06em;
+  text-transform: uppercase; background: var(--soft); color: var(--accent); border-radius: 8px; padding: .45rem .8rem; text-align: center;
+}
+
+/* Letter */
+.letter {
+  background: var(--surface); border: 2px solid var(--line); border-radius: 6px 22px 22px 22px; padding: 1.6rem 1.4rem;
+  display: flex; flex-direction: column; gap: 1.1rem; box-shadow: 8px 8px 0 var(--soft);
+}
+.letter .sign { font-family: var(--font-hand); font-size: 1.7rem; color: var(--accent); text-align: right; }
+.aside { font-family: var(--font-hand); font-size: 1.45rem; color: var(--accent2); line-height: 1.25; padding-left: .9rem; border-left: 3px solid var(--accent2); }
+
+/* Case file / scrapbook */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .9rem; }
+.card { position: relative; height: 200px; perspective: 800px; padding: 0; border: 0; background: none; text-align: left; }
+.card .face {
+  position: absolute; inset: 0; border-radius: 14px; padding: .9rem; backface-visibility: hidden;
+  display: flex; flex-direction: column; justify-content: space-between; transition: transform .5s ease;
+  border: 2px solid var(--line); background: var(--surface);
+}
+.card .front { transform: rotate(var(--tilt, 0deg)); }
+.card .back { transform: rotateY(180deg); background: var(--soft); font-size: .93rem; line-height: 1.4; justify-content: center; }
+.card.flipped .front { transform: rotateY(-180deg); }
+.card.flipped .back { transform: rotateY(0); }
+.card .tag { font-family: var(--font-display); font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent2); }
+.card .big { font-family: var(--font-hand); font-size: 1.9rem; line-height: 1.1; color: var(--accent); }
+.card .hint { font-size: .8rem; color: var(--muted); }
+.tape { position: absolute; top: -9px; left: 50%; width: 54px; height: 18px; background: var(--soft); border: 1px solid var(--line); transform: translateX(-50%) rotate(-3deg); z-index: 2; }
+
+/* Gifts */
+.gifts { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
+.gift { background: none; border: 0; padding: 0; display: flex; flex-direction: column; align-items: center; gap: .3rem; color: var(--fg); }
+.gift svg { width: 100%; max-width: 110px; height: auto; transition: transform .2s ease; }
+.gift:hover svg { transform: translateY(-4px) rotate(-3deg); }
+.gift.open .lid { transform: translate(8px, -26px) rotate(18deg); }
+.gift .lid { transition: transform .35s ease; transform-origin: 50% 100%; }
+.gift span { font-family: var(--font-display); font-size: .9rem; }
+#giftReveal { min-height: 6rem; }
+
+/* Cake */
+.cake-box { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.cake { width: 100%; max-width: 280px; height: auto; }
+.flame { transform-origin: 50% 100%; animation: flick .5s ease-in-out infinite alternate; }
+.flame:nth-of-type(2) { animation-delay: -.2s; }
+.flame:nth-of-type(3) { animation-delay: -.35s; }
+@keyframes flick { from { transform: scale(1, 1) rotate(-3deg); } to { transform: scale(.88, 1.1) rotate(3deg); } }
+.out .flame { display: none; }
+.slice-row { display: flex; gap: .4rem; flex-wrap: wrap; justify-content: center; }
+.slice-dot { width: 18px; height: 18px; border-radius: 50% 50% 4px 4px; background: var(--accent); }
+.slice-dot.gone { background: transparent; border: 2px dashed var(--line); }
+.actions { display: flex; gap: .8rem; flex-wrap: wrap; justify-content: center; }
+
+/* Secret */
+.secret { display: flex; flex-direction: column; gap: 1rem; text-align: center; }
+.secret .msg { background: var(--surface); border: 2px solid var(--line); border-radius: 22px; padding: 1.4rem 1.3rem; box-shadow: 8px 8px 0 var(--soft); }
+.fade-in { animation: fadeIn 1.2s ease both; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+.final { text-align: center; align-items: center; }
+.final .hand { font-size: 2rem; }
+canvas#fx { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 50; }
+[hidden] { display: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="bearBase">
+      <circle cx="26" cy="30" r="17" fill="var(--bear)"/><circle cx="26" cy="30" r="8.5" fill="var(--bear-in)"/>
+      <circle cx="94" cy="30" r="17" fill="var(--bear)"/><circle cx="94" cy="30" r="8.5" fill="var(--bear-in)"/>
+      <ellipse cx="60" cy="102" rx="34" ry="22" fill="var(--bear)"/>
+      <ellipse cx="60" cy="106" rx="20" ry="13" fill="var(--bear-in)"/>
+      <circle cx="60" cy="58" r="38" fill="var(--bear)"/>
+      <ellipse cx="60" cy="72" rx="17" ry="12.5" fill="var(--muzzle)"/>
+      <circle cx="46" cy="54" r="4.2" fill="var(--bear-ink)"/><circle cx="74" cy="54" r="4.2" fill="var(--bear-ink)"/>
+      <circle cx="47.3" cy="52.6" r="1.3" fill="#fff"/><circle cx="75.3" cy="52.6" r="1.3" fill="#fff"/>
+      <ellipse cx="60" cy="66.5" rx="5.2" ry="3.7" fill="var(--bear-ink)"/>
+      <path d="M60 70v4M53.5 77.5q6.5 5.5 13 0" stroke="var(--bear-ink)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      <circle cx="36" cy="68" r="6" fill="#ff8fb1" opacity=".55"/><circle cx="84" cy="68" r="6" fill="#ff8fb1" opacity=".55"/>
+    </g>
+    <symbol id="bearA" viewBox="0 0 120 124">
+      <use href="#bearBase"/>
+      <path d="M78 22 L100 10 L96 34 Z M78 22 L58 10 L62 34 Z" fill="#ff5c93" transform="translate(6 2) scale(.9)"/>
+      <circle cx="85" cy="22" r="5" fill="#d93a76"/>
+    </symbol>
+    <symbol id="bearB" viewBox="0 0 120 124">
+      <use href="#bearBase"/>
+      <path d="M60 -2 L82 28 L38 28 Z" fill="#8d6bd6"/><circle cx="60" cy="-2" r="5" fill="#ffd34d"/>
+      <path d="M44 20 l32 0 M41 25 l38 0" stroke="#ffd34d" stroke-width="2.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="giftbox" viewBox="0 0 110 110">
+      <rect x="14" y="48" width="82" height="52" rx="6" fill="currentColor" opacity=".9"/>
+      <rect x="49" y="48" width="12" height="52" fill="#fff" opacity=".85"/>
+      <g class="lid"><rect x="8" y="32" width="94" height="22" rx="6" fill="currentColor"/>
+      <rect x="49" y="32" width="12" height="22" fill="#fff" opacity=".85"/>
+      <path d="M55 32c-14-20-30-8-18 0zM55 32c14-20 30-8 18 0z" fill="#fff" opacity=".9"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<main>
+
+  <!-- Opening -->
+  <section class="scene" id="s-open">
+    <div class="center"><p class="eyebrow">A surprise for Sneha</p></div>
+    <div class="bears">
+      <div class="bear-wrap">
+        <div class="bubble" id="bubA">Oh, look who's finally here! The birthday princess has arrived... after probably taking forever to get ready. 😂🎀</div>
+        <svg class="bear a" id="bearA" viewBox="0 0 120 124" role="img" aria-label="A teddy bear with a bow"><use href="#bearA"/></svg>
+      </div>
+      <div class="bear-wrap">
+        <div class="bubble" id="bubB">Don't act surprised, Sneha. You knew your best friend was going to do something extra. 😌</div>
+        <svg class="bear b" id="bearB" viewBox="0 0 120 124" role="img" aria-label="A teddy bear in a party hat"><use href="#bearB"/></svg>
+      </div>
+    </div>
+    <button class="btn" id="openBtn" type="button">Open your surprise</button>
+  </section>
+
+  <!-- Welcome -->
+  <section class="scene" id="s-welcome" hidden>
+    <div class="center">
+      <p class="eyebrow">It's official</p>
+      <h1>Happy Birthday, Sneha!</h1>
+    </div>
+    <p class="warn">Warning: today's birthday girl may be dangerously cute and slightly dramatic.</p>
+    <p class="center tease" id="welcomeLine">Congratulations! You've officially unlocked another year of being adorable and annoying.</p>
+    <div class="actions">
+      <button class="btn ghost" id="moreTease" type="button">Tease me again</button>
+      <button class="btn" data-next="s-letter" type="button">Read my letter</button>
+    </div>
+  </section>
+
+  <!-- Letter -->
+  <section class="scene" id="s-letter" hidden>
+    <div><p class="eyebrow">Friendship letter</p><h2>Dear Sneha,</h2></div>
+    <div class="letter">
+      <p>Today is your day, so I'm going to be nice. Mostly. I wanted to write down what you actually are to me, because I don't say it out loud nearly enough.</p>
+      <p>You're the person I want to tell things to first. Good news, bad news, random news that matters to nobody else. You listen like it matters, and somehow you always make it feel lighter.</p>
+      <p class="aside">Okay, enough smiling at the screen. We know you're secretly enjoying this.</p>
+      <p>You make ordinary days feel like they were planned for fun. You show up, you care, and you make people around you feel safe being exactly who they are. That's rare, and I don't take it for granted.</p>
+      <p class="aside">Don't let this birthday make you too proud. You're still the same little troublemaker. 😂</p>
+      <p>So here's my wish for this year: more laughing until it hurts, more dreams that scare you a little, and more people who love you the way you love everyone else. I plan to be at the front of that line.</p>
+      <p class="sign">Your best friend, always 🧸</p>
+    </div>
+    <button class="btn" data-next="s-scrap" type="button">Open the case file</button>
+  </section>
+
+  <!-- Scrapbook -->
+  <section class="scene" id="s-scrap" hidden>
+    <div><p class="eyebrow">The scrapbook</p><h2>Official case file: Sneha</h2></div>
+    <p class="tease">Tap each exhibit to reveal the evidence. Findings are completely unbiased.</p>
+    <div class="cards" id="cards"></div>
+    <button class="btn" id="scrapNext" data-next="s-gift" type="button" hidden>On to the presents</button>
+  </section>
+
+  <!-- Gifts -->
+  <section class="scene" id="s-gift" hidden>
+    <div><p class="eyebrow">Presents</p><h2>Three gifts. One tiny conspiracy.</h2></div>
+    <p class="tease">The bears have been guarding these all week. They may know something. Pick one.</p>
+    <div class="gifts" id="gifts">
+      <button class="gift" type="button" style="color:#e2557f" data-i="0"><svg viewBox="0 0 110 110"><use href="#giftbox"/></svg><span>Gift one</span></button>
+      <button class="gift" type="button" style="color:#7f5bd0" data-i="1"><svg viewBox="0 0 110 110"><use href="#giftbox"/></svg><span>Gift two</span></button>
+      <button class="gift" type="button" style="color:#e09a2f" data-i="2"><svg viewBox="0 0 110 110"><use href="#giftbox"/></svg><span>Gift three</span></button>
+    </div>
+    <div class="note" id="giftReveal">Go on, pick one. The bears are pretending not to watch.</div>
+    <button class="btn" id="giftNext" data-next="s-cake" type="button" hidden>Bring out the cake</button>
+  </section>
+
+  <!-- Cake -->
+  <section class="scene" id="s-cake" hidden>
+    <div><p class="eyebrow">Cake time</p><h2>Make a wish, Miss Birthday Queen</h2></div>
+    <div class="cake-box" id="cakeBox">
+      <svg class="cake" viewBox="0 0 280 230" role="img" aria-label="A birthday cake with three candles">
+        <ellipse cx="140" cy="214" rx="120" ry="12" fill="var(--soft)"/>
+        <rect x="40" y="130" width="200" height="80" rx="14" fill="#f7b6cd"/>
+        <rect x="60" y="86" width="160" height="50" rx="12" fill="#ffd0df"/>
+        <path d="M40 148q15 16 30 0t30 0 30 0 30 0 30 0 30 0 20 0v-18H40z" fill="#fff"/>
+        <path d="M60 104q13 14 26 0t26 0 26 0 26 0 26 0v-18H60z" fill="#fff"/>
+        <circle cx="90" cy="182" r="5" fill="#d93a76"/><circle cx="140" cy="190" r="5" fill="#7f5bd0"/><circle cx="190" cy="182" r="5" fill="#e09a2f"/>
+        <rect x="100" y="50" width="8" height="38" rx="3" fill="#8d6bd6"/><rect x="136" y="46" width="8" height="42" rx="3" fill="#ff7aa9"/><rect x="172" y="50" width="8" height="38" rx="3" fill="#ffc34d"/>
+        <path class="flame" d="M104 46c-7-9 0-18 0-22 5 5 9 14 0 22z" fill="#ffb02e"/>
+        <path class="flame" d="M140 42c-7-9 0-18 0-22 5 5 9 14 0 22z" fill="#ffb02e"/>
+        <path class="flame" d="M176 46c-7-9 0-18 0-22 5 5 9 14 0 22z" fill="#ffb02e"/>
+      </svg>
+      <p class="note" id="cakeMsg">Three candles, one wish, zero pressure. Blow them out when you're ready.</p>
+      <div class="actions">
+        <button class="btn" id="blowBtn" type="button">Blow the candles</button>
+        <button class="btn ghost" id="sliceBtn" type="button" hidden>Take a slice</button>
+      </div>
+      <div class="slice-row" id="sliceRow" aria-label="Slices left" hidden></div>
+    </div>
+    <button class="btn" id="cakeNext" data-next="s-secret" type="button" hidden>One last thing</button>
+  </section>
+
+  <!-- Secret -->
+  <section class="scene" id="s-secret" hidden>
+    <div><p class="eyebrow">Top secret</p><h2>A message just for you</h2></div>
+    <div class="secret">
+      <p class="tease" id="secretTease">Ready? It's a little emotional. You can pretend you're not, but we both know that little smile is there. 🤭</p>
+      <button class="btn" id="secretBtn" type="button">Reveal the secret</button>
+      <div id="secretMsg" hidden></div>
+    </div>
+    <button class="btn" id="secretNext" data-next="s-final" type="button" hidden>Almost done</button>
+  </section>
+
+  <!-- Final -->
+  <section class="scene final" id="s-final" hidden>
+    <div class="bears" style="width:100%">
+      <svg class="bear a" viewBox="0 0 120 124" aria-hidden="true"><use href="#bearA"/></svg>
+      <svg class="bear b" viewBox="0 0 120 124" aria-hidden="true"><use href="#bearB"/></svg>
+    </div>
+    <p class="tease">Fine, fine! You're special. Happy now, Miss Birthday Queen? 👑</p>
+    <p class="hand">If being cute was a competition, you'd probably win... and then brag about it for the next ten years.</p>
+    <p>But really, Sneha: thank you for being my person. Annoying me, laughing with me, and loving me on my worst days. I'm so glad you were born.</p>
+    <p class="hand">Happy Birthday, my favourite troublemaker. 💗</p>
+    <button class="btn" id="finalBtn" type="button">One more round of confetti</button>
+  </section>
+
+</main>
+
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ---------- confetti ---------- */
+  var cv = $("fx"), cx = cv.getContext("2d"), parts = [], raf = 0;
+  function size() { cv.width = window.innerWidth; cv.height = window.innerHeight; }
+  size(); window.addEventListener("resize", size);
+  var colors = ["#ff7aa9", "#d93a76", "#b9a0ff", "#ffd34d", "#7fd6c2", "#ffffff"];
+  function burst(n) {
+    if (reduce) return;
+    for (var i = 0; i < (n || 90); i++) {
+      parts.push({
+        x: cv.width / 2, y: cv.height * 0.55,
+        vx: (Math.random() - 0.5) * 12, vy: -Math.random() * 13 - 4,
+        r: Math.random() * 6 + 4, c: colors[(Math.random() * colors.length) | 0],
+        a: Math.random() * 6, va: (Math.random() - 0.5) * 0.4, heart: Math.random() < 0.3, life: 0
+      });
+    }
+    if (!raf) raf = requestAnimationFrame(tick);
+  }
+  function heart(x, y, s, c) {
+    cx.fillStyle = c; cx.beginPath();
+    cx.moveTo(x, y + s / 4);
+    cx.bezierCurveTo(x, y, x - s / 2, y, x - s / 2, y + s / 4);
+    cx.bezierCurveTo(x - s / 2, y + s / 2, x, y + s * 0.7, x, y + s);
+    cx.bezierCurveTo(x, y + s * 0.7, x + s / 2, y + s / 2, x + s / 2, y + s / 4);
+    cx.bezierCurveTo(x + s / 2, y, x, y, x, y + s / 4);
+    cx.fill();
+  }
+  function tick() {
+    cx.clearRect(0, 0, cv.width, cv.height);
+    parts = parts.filter(function (p) { return p.life < 160 && p.y < cv.height + 20; });
+    parts.forEach(function (p) {
+      p.life++; p.vy += 0.35; p.vx *= 0.99; p.x += p.vx; p.y += p.vy; p.a += p.va;
+      cx.save(); cx.translate(p.x, p.y); cx.rotate(p.a); cx.globalAlpha = Math.max(0, 1 - p.life / 160);
+      if (p.heart) heart(0, -p.r, p.r * 2, p.c); else { cx.fillStyle = p.c; cx.fillRect(-p.r / 2, -p.r / 3, p.r, p.r * 0.6); }
+      cx.restore();
+    });
+    raf = parts.length ? requestAnimationFrame(tick) : 0;
+    if (!raf) cx.clearRect(0, 0, cv.width, cv.height);
+  }
+
+  /* ---------- scene flow ---------- */
+  function reveal(id) {
+    var el = $(id); if (!el) return;
+    el.hidden = false; el.classList.add("pop");
+    el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    burst(50);
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-next]");
+    if (b) { b.disabled = true; reveal(b.getAttribute("data-next")); }
+  });
+  function say(el, text) { el.textContent = text; el.hidden = false; el.classList.remove("pop"); void el.offsetWidth; el.classList.add("pop"); }
+
+  /* ---------- opening ---------- */
+  $("openBtn").addEventListener("click", function () {
+    var btn = this; btn.disabled = true;
+    say($("bubA"), "Are you sure you're ready, Sneha? Even your curiosity is being dramatic today. 🤭");
+    $("bearA").classList.add("hop");
+    setTimeout(function () {
+      say($("bubB"), "Shhh! It's her birthday. Let her be dramatic in peace. 😂");
+      $("bearB").classList.add("hop");
+    }, 1400);
+    setTimeout(function () { reveal("s-welcome"); }, 3200);
+  });
+
+  /* ---------- welcome teasing ---------- */
+  var teases = [
+    "Congratulations! You've officially unlocked another year of being adorable and annoying.",
+    "A special birthday wish for someone who is 50% sweetness and 50% trouble.",
+    "If you're reading this with a big smile, no you're not. (Yes you are.)",
+    "Today you are legally allowed to be 100% dramatic. Use it wisely. Or don't."
+  ], ti = 0;
+  $("moreTease").addEventListener("click", function () {
+    ti = (ti + 1) % teases.length;
+    say($("welcomeLine"), teases[ti]); burst(30);
+  });
+
+  /* ---------- scrapbook ---------- */
+  var exhibits = [
+    ["Exhibit A", "Says \"five more minutes\" and means a small business trip."],
+    ["Exhibit B", "Certified expert at being cute, then acting like it was an accident."],
+    ["Exhibit C", "Has a smile that makes a bad day give up and leave. Honestly rude."],
+    ["Exhibit D", "Talks me into things in four words. I fall for it every time."],
+    ["Exhibit E", "A little dramatic, always loyal. I'd still pick her for my team."],
+    ["Final finding", "Adorable, loyal and slightly chaotic. Case closed. 🧸"]
+  ], flipped = 0, tilts = [-2, 1.5, -1, 2, -1.5, 1];
+  var cardsEl = $("cards");
+  exhibits.forEach(function (ex, i) {
+    var c = document.createElement("button");
+    c.type = "button"; c.className = "card"; c.setAttribute("aria-pressed", "false");
+    c.innerHTML = '<span class="tape"></span>' +
+      '<span class="face front" style="--tilt:' + tilts[i] + 'deg"><span class="tag">' + ex[0] + '</span><span class="big">Classified</span><span class="hint">Tap to reveal</span></span>' +
+      '<span class="face back"><span class="tag">' + ex[0] + '</span><span>' + ex[1] + '</span></span>';
+    c.addEventListener("click", function () {
+      if (c.classList.contains("flipped")) { c.classList.remove("flipped"); c.setAttribute("aria-pressed", "false"); return; }
+      c.classList.add("flipped"); c.setAttribute("aria-pressed", "true");
+      if (!c.dataset.seen) { c.dataset.seen = "1"; flipped++; if (flipped === exhibits.length) { $("scrapNext").hidden = false; burst(60); } }
+    });
+    cardsEl.appendChild(c);
+  });
+
+  /* ---------- gifts ---------- */
+  var giftLines = [
+    ["🧸 Bear #1 whispers: \"Psst. Don't tell her, but this one is full of hugs. Unlimited. Non-refundable.\"", ""],
+    ["🧸 Bear #2 whispers: \"We were told to keep a straight face. We failed. It's a coupon for one free 'you were right' from me. Use it before I change my mind.\"", ""],
+    ["🧸 Bear #3 whispers: \"Okay, the real one: a lifetime guarantee that I'm on your side. Even when you're being dramatic. Especially then.\"", ""]
+  ], giftsOpened = {}, gcount = 0;
+  document.querySelectorAll(".gift").forEach(function (g) {
+    g.addEventListener("click", function () {
+      var i = +g.dataset.i; g.classList.add("open");
+      var r = $("giftReveal"); r.textContent = giftLines[i][0]; r.classList.remove("pop"); void r.offsetWidth; r.classList.add("pop");
+      if (!giftsOpened[i]) { giftsOpened[i] = 1; gcount++; burst(40); }
+      if (gcount === 3) $("giftNext").hidden = false;
+    });
+  });
+
+  /* ---------- cake ---------- */
+  var slices = 0, total = 8, cakeMsg = $("cakeMsg"), row = $("sliceRow");
+  var sliceLines = [
+    "A reasonable slice. Proud of you.",
+    "A second slice? Bold. I respect it.",
+    "Sneha... the bears are looking at each other nervously. 👀",
+    "Okay, that's a lot of cake for one person.",
+    "Don't make me come over there.",
+    "Remember to leave some for the people who love you. (That's me.)",
+    "Last slice standing. Share it with someone. Please. 😂",
+    "Fine. You win. It's your birthday. Eat the cake."
+  ];
+  function drawSlices() {
+    row.innerHTML = "";
+    for (var i = 0; i < total; i++) { var d = document.createElement("span"); d.className = "slice-dot" + (i < slices ? " gone" : ""); row.appendChild(d); }
+  }
+  $("blowBtn").addEventListener("click", function () {
+    this.hidden = true; $("cakeBox").classList.add("out"); burst(110);
+    say(cakeMsg, "Wish made? Don't tell me. Wishes only work if you keep them secret. I'll just quietly help make it come true.");
+    $("sliceBtn").hidden = false; row.hidden = false; drawSlices();
+    setTimeout(function () { $("cakeNext").hidden = false; }, 1200);
+  });
+  $("sliceBtn").addEventListener("click", function () {
+    if (slices >= total) return;
+    say(cakeMsg, sliceLines[slices]); slices++; drawSlices();
+    if (slices >= total) { this.disabled = true; this.textContent = "Cake status: gone"; burst(60); }
+  });
+
+  /* ---------- secret message ---------- */
+  $("secretBtn").addEventListener("click", function () {
+    var btn = this; btn.hidden = true;
+    say($("secretTease"), "Okay, teasing break is over. Serious voice for ten seconds.");
+    setTimeout(function () {
+      var m = $("secretMsg"); m.hidden = false;
+      m.innerHTML = '<div class="msg fade-in"><p>Sneha, you probably don\'t know how much lighter my life got the day you walked into it.</p><br><p>You\'re the one who makes my hard days easier and my good days louder. If I could give you one thing for your birthday, it would be the chance to see yourself the way I see you. You\'d never doubt how loved you are again.</p><br><p class="hand">I love you. Please never change. (Except maybe get ready a little faster.) 💗</p></div>';
+      burst(70);
+      setTimeout(function () { $("secretNext").hidden = false; }, 1600);
+    }, 2200);
+  });
+
+  $("finalBtn").addEventListener("click", function () { burst(160); });
+})();
+</script>
+
+</body></html>
